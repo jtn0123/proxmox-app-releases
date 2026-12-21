@@ -1,0 +1,8 @@
+{
+  "versionCode": 19,
+  "versionName": "0.3.16",
+  "minSdk": 37,
+  "apk": "proxmox-monitor-0.3.16.apk",
+  "sha256": "a403cc679602ce8fb336bf3c29f19fc9cfd480f0bdcae1da5008860ac2f32828",
+  "notes": "### Fixes\n\n- **A forced update check keeps its result.** When the dashboard refreshed while \"Check for\n  updates\" was still asking the nodes to refresh their package lists, the forced check's\n  result could be replaced by what was read before the lists were refreshed.\n- **Disk temperatures load faster.** Summarizing the temperature history took about 1.6 times as\n  long in 0.3.15 as before. It is back to its earlier speed.\n\n### Changes\n\n- **Release notes you can read in full.** The update screen now keeps up to 8,000 characters of\n  a release's notes instead of 2,000. Long notes show their first lines with \"Show more\", and the\n  install prompt shows them in a box that scrolls. Bullets, headings and bold text are shown\n  as plain, tidy text.\n\n### Under the hood\n\n- Updated tokio to 1.55.0 and 13 other Rust libraries to their latest compatible releases.\n- No source file is longer than 750 lines now (the limit was 1,000).\n- Performance benchmarks are part of the repository (`scripts/bench.sh`), and the checks now\n  build the Rust documentation with warnings as errors."
+}
