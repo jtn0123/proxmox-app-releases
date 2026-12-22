@@ -1,0 +1,8 @@
+{
+  "versionCode": 20,
+  "versionName": "0.3.17",
+  "minSdk": 37,
+  "apk": "proxmox-monitor-0.3.17.apk",
+  "sha256": "3cd7a45b26b3364e56a762fde6b865d612b7ef0aa8a48ed22f8b7267216f4218",
+  "notes": "### Fixes\n\n- **Upgrade logs stay where you scroll.** New lines no longer pull you back to the bottom. \"Jump\n  to latest\" takes you there. The VPN tunnel log works the same way.\n- **Ages keep counting.** \"Saved data from 5 min ago\" and other ages no longer freeze while a\n  screen stays open.\n- **Back goes one step back when adding a server.** It used to close the wizard and lose what\n  you had entered.\n- **Turning the phone keeps your place.** Open questions and half-filled forms no longer\n  disappear when the screen rotates.\n- **Failures are shown.** Silencing or restoring a warning, or refreshing all servers, says when\n  it did not work. Settings that could not be loaded say so and offer Retry.\n- **Clearer SSH errors.** A command that fails on a node is now reported as that, with what the\n  node said, not as a \"Proxmox API error\".\n\n### Changes\n\n- **Private in the app switcher.** With \"Require unlock\" on, recent apps no longer shows a\n  picture of the last screen.\n- **A much smaller download.** The app is about 24 MB instead of 44 MB."
+}
