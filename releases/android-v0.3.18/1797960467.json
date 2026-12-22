@@ -1,0 +1,8 @@
+{
+  "versionCode": 21,
+  "versionName": "0.3.18",
+  "minSdk": 37,
+  "apk": "proxmox-monitor-0.3.18.apk",
+  "sha256": "827955c00a251c27ef4bb31da3aaacc7018a2b6fb52cdcf77b98205aba5e0db0",
+  "notes": "### Changes\n\n- **New dashboard.** The top says in one sentence whether everything is okay, on a green, amber\n  or red background. Below it, each node shows which guests use its memory and how busy its CPU\n  was over the last hour. Storages are one line each, problems first.\n- **New Nodes tab.** Each node has a bar with one block per guest, sized by memory. Tap a block to\n  open that guest. Search and filters moved behind icons at the top.\n- **New Backups tab.** The last seven days of every guest at a glance: backed up, failed, missed or\n  not in a job. Tap a guest to see why its backup failed, back it up now or open the task log.\n- **New Alert history.** A timeline per node shows when things went wrong and for how long. What is\n  wrong now comes first.\n\n### Fixes\n\n- **Updates work when GitHub says \"rate limit reached\".** GitHub allows a home network only 60\n  update checks an hour. When it refuses, the app now gets the update another way. Every check of\n  the download before it installs is unchanged."
+}
