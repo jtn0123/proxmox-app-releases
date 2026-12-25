@@ -1,0 +1,8 @@
+{
+  "versionCode": 24,
+  "versionName": "0.3.21",
+  "minSdk": 37,
+  "apk": "proxmox-monitor-0.3.21.apk",
+  "sha256": "69796c9730102430a7cc127cbd192f9e88397d4c8e96390b8bd4e2f1c5d6b81e",
+  "notes": "**New**\n\n- **The console locks itself.** After 30 seconds away from the app it asks for your fingerprint or screen lock again. What runs in it goes on, and the app switcher no longer shows a picture of it.\n- **Growing a disk asks for you,** and shows the old and the new size first. It cannot be undone.\n- **A guest's warnings are on its own page,** with what to do about them.\n\n**Fixed**\n\n- Warnings can be read to the end.\n- A damaged or much too small backup is marked on its own day, and is no longer called the last good one.\n- \"Memory keeps climbing\" and \"busy for hours\" warnings no longer vanish when the cluster does not answer once.\n- Removing a server tells you when a node there is still set to update itself, and how to stop that.\n- After a restart or shutdown, the lists catch up by themselves.\n- \"Back up now\", and restarting or shutting down a node, say why they failed.\n- Error pages scroll, so \"Try again\" can always be reached.\n- A failed scheduled update can be cleared without scheduling it again.\n- Changing a guest's hardware shows that it is working.\n- A typed root password no longer waits on the schedule page when you leave the app."
+}
