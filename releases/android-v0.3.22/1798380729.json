@@ -1,0 +1,8 @@
+{
+  "versionCode": 25,
+  "versionName": "0.3.22",
+  "minSdk": 37,
+  "apk": "proxmox-monitor-0.3.22.apk",
+  "sha256": "5e793b041f4add281d15bc81f86799437d86a6e79a0d4e793349cfca2e01d093",
+  "notes": "**New**\n\n- **Disk trouble is told, and stays told.** A failing disk that dies keeps its warning; until now the app said that all was well again. It also warns when a disk or ZFS pool is gone, when a disk no longer says how it is, and when one makes errors long before it calls itself failing.\n- **You have the last word.** On the node's page, say that you took a disk out, that it comes and goes, or that it is fine as it is.\n- **Temperature limits by type:** warnings start at 75 \u00b0C for NVMe, 65 for SATA SSDs and 55 for hard disks.\n- **A disk that hangs does not block your server.** The app stops asking for it until the node was restarted, or you tell it to ask again.\n- **Snoozed warnings come back when they get worse,** of every kind.\n- **A smaller engine,** about 13% less than before.\n\n**Fixed**\n\n- A ZFS pool with damaged data keeps its warning after the next scrub, and says how to find the damaged files.\n- Every way a disk says that it is failing is understood, SAS disks' too.\n- A hot disk that stops answering keeps its warning for a while.\n- Refreshing a node's page that finds a failing disk says so everywhere at once.\n- Scheduling an update or calling it off no longer says \"shell closed\" when it worked.\n- Leaving the app during an update through the web page no longer leaves a root shell open afterwards.\n\nAfter this update, a ZFS pool that is already down is told once more."
+}
