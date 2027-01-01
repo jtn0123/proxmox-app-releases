@@ -1,0 +1,8 @@
+{
+  "versionCode": 26,
+  "versionName": "0.3.23",
+  "minSdk": 37,
+  "apk": "proxmox-monitor-0.3.23.apk",
+  "sha256": "f0bd634947c61f7f877656f57290b1e31b1a1d68510b828bedc536c0cf36cc9f",
+  "notes": "## Changes\n\n- **Move one guest to another node,** from the \u22ee menu on its page. The app says first whether the guest stays up, asks about local disks, goes on when you leave the page, and looks at the end where the guest really is.\n- **Creating or restoring a guest is followed to its end,** and then opens the guest. Forms keep what you typed; passwords are never kept.\n- **A task's log opens on top of the page** you were on, and goes on reading for as long as the task runs.\n- **Running updates show on the lock screen and in the status bar** as a Live Update.\n- **The console** has a row of symbols and Ctrl keys, and copies a single line. The screen stays on while you use it, and for five minutes after.\n- **Storage and All servers** look like the other pages. A storage's page shows its last month. Past alerts open in place.\n- **Tablets and unfolded phones** get the tabs at the side and lines of a readable length.\n- **Easier to hit and to hear.** Rows are at least as high as a thumb needs, and every control says to TalkBack what it is and whether it is on.\n\n## Fixes\n\n- **No answer to a move is not a no.** When the connection drops while the guests of a node are moved, the app says that the move may be running and where to look. It said that the move had failed.\n- **A storage's forecast** is no longer shown with a date that has gone by."
+}
