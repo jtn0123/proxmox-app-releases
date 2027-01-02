@@ -1,0 +1,8 @@
+{
+  "versionCode": 27,
+  "versionName": "0.3.24",
+  "minSdk": 37,
+  "apk": "proxmox-monitor-0.3.24.apk",
+  "sha256": "68e6408e94a57c049e759d60c3aad8a4304dd16a65f267816f8d14c6bfbf4a03",
+  "notes": "## Changes\n\n- **Maintenance mode** pauses alerts for a node or a server while you work on it, for 1 hour, 4 hours or until morning.\n- **New warnings:** replication that fails or is late, what Ceph complains about, and Proxmox services that have failed, with a restart on the node's page. Old snapshots are pointed out, without an alert.\n- **Your own limits** for a storage or a guest: choose when it warns and when it is critical.\n- **Act from the alert.** Start a stopped guest or turn on a node from the notification.\n- **Search everything:** nodes, guests, templates and storage on all servers, by name, VMID or tag.\n- **The widget can be used:** tap a node, check now, and choose which server it shows.\n- **A guest's page** shows its network address and its notes.\n- **Graphs** all follow your finger to the same moment. Choose Hour, Day, Week or Month instead of pinching.\n- **Share a summary** of a problem, with names and addresses replaced.\n- **Move to another phone** with an encrypted setup file. Tokens and keys go in only if you ask, a saved root password never.\n- **Alert history** is in the \u22ee menu, and says \"Cleared\" only when the app saw it.\n\n## Fixes\n\n- **Alerts about a problem older than two weeks never reached you.** Android dropped them without a word. They now arrive.\n- **The widget could go back to an old state** for about a minute after the phone started or the app was updated.\n- **A guest that was off the whole time** had a graph of full memory."
+}
